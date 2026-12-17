@@ -1,0 +1,19 @@
+Au caractère Ligne:1 : 296
++ ... '../models/event.dart'; class DatabaseHelper {   static final Databas ...
++                                                                  ~
+Élément « ( » manquant dans la liste de paramètres de la méthode de classe.
+Au caractère Ligne:1 : 296
++ ... '../models/event.dart'; class DatabaseHelper {   static final Databas ...
++                                                                  ~
+Corps de la fonction manquant dans la déclaration de la function.
+Au caractère Ligne:1 : 4012
++ ... ere: 'id = ?',       whereArgs: [id],     );     notifyDataChanged(); ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Le terminateur ' est manquant dans la chaîne.
+Au caractère Ligne:1 : 280
++ ... .dart'; import '../models/event.dart'; class DatabaseHelper {   stati ...
++                                                                 ~
+Accolade fermante « } » manquante dans le bloc d'instruction ou définition du type manquante.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingMethodParameterList
+ 
