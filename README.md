@@ -1,17 +1,37 @@
-# unitask
+# UniTask
 
-A new Flutter project.
+## A. Author
+- **Name:** Firas Sghaier
+- **Matricola:** [351985]
 
-## Getting Started
+## B. Project Title
+UniTask — Flutter Student Task & Calendar Management App
 
-This project is a starting point for a Flutter application.
+## C. Overview & Main Features
+UniTask is a Flutter/Dart mobile application for students to manage tasks, deadlines, and schedules:
+- User authentication (login, account creation, password recovery).
+- Task creation, management, and completion tracking.
+- Calendar event scheduling and dashboard overview.
+- Student profile and localization support (FR, AR, IT, including RTL for Arabic).
 
-A few resources to get you started if this is your first Flutter project:
+## D. User Experience Overview
+- **Login:** ![Login](docs/login.png)
+- **Create Account:** ![Create Account](docs/create_compt.png)
+- **Forgot Password:** ![Forgot Password](docs/forget.png)
+- **Dashboard:** ![Dashboard](docs/dashboard.png)
+- **Add Task:** ![Add Task](docs/add_task.png)
+- **Create Task:** ![Create Task](docs/create_task..png)
+- **Calendar:** ![Calendar](docs/add_calandre.png)
+- **Profile:** ![Profile](docs/profil.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## E. Technology & Implementation Notes
+- **Packages:** [lister les packages de `pubspec.yaml`].
+- **Storage & Networking:** Local persistence on device [adapter si Firebase/API est utilisé].
+- **Notable Choices & Issues Solved:**
+  - Fixed the `RenderFlex` right overflow (`54px`) on the weekly activity header using `Expanded`, `maxLines`, `overflow: TextOverflow.ellipsis`, and localized `weekly_activity_curve` keys across FR/AR/IT.
+  - Installed directly via APK on Android to bypass ADB `device offline` errors during testing.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run Locally
+```bash
+flutter pub get
+flutter run
